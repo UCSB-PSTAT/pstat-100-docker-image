@@ -31,7 +31,7 @@ RUN pip install datascience \
     keras \
     bokeh
 
-RUN conda install -y nodejs \
+RUN mamba install -y nodejs \
         altair \
         cmdstan \
         hypothesis \
@@ -51,8 +51,8 @@ RUN conda install -y nodejs \
         vega_datasets
 
 # Install Pytorch via conda with CPU resources (no cuda in GCP) 
-RUN conda install -y pytorch torchvision torchaudio cpuonly -c pytorch
-RUN conda install -y -c conda-forge "openssl>=3.2" && \
+RUN mamba install -y pytorch torchvision torchaudio cpuonly -c pytorch
+RUN mamba install -y -c conda-forge "openssl>=3.2" && \
     echo "/opt/conda/lib" > /etc/ld.so.conf.d/conda.conf && \
     ldconfig
 
