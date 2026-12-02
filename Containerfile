@@ -24,6 +24,7 @@ RUN pip install datascience \
     plotly \
     graphviz \
     seaborn \
+    spacy \
     statsmodels \
     xgboost \
     Scrapy \
@@ -46,7 +47,6 @@ RUN mamba install -y nodejs \
         r-kableextra \
 	r-leaps \
         r-umap \
-        spacy \
         tweepy \
         vega_datasets
 
